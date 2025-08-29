@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet"href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+    <div class="logo">My Portfolio</div>
+        <button class="menu-btn"onclick="toggleMenu()">≡</button>
+        <!-- hidden menu -->
+         <div class="nav-links"id="navlinks">
+        <a href="index.html">Home</a> 
+        <a href="about.html">About</a> 
+        <a href="skills.html">skills/Technologies</a> 
+        <a href="project.html">Project</a> 
+        <a href="contact.html">Contact</a>
+        <!-- search inside menu -->
+         <form class="search-box"onsubmit="return performSearch(event)">
+        <input type="text"id="searchInput"placeholder="search.......">
+        <button onclick="searchSection()">Go</button>
+         </div>
+          </div>
+   </nav> 
+    <h2>My Skills</h2>
+    <div class="skill">
+        <div class="skill-name">PHP</div>
+        <div class="progress-bar">
+            <div class="progress php">65%</div>
+        </div>
+        <div class="skill-name">HTML</div>
+            <div class="progress-bar">
+                <div class="progress html">80%</div>
+            </div>
+            <div class="skill-name">CSS</div>
+            <div class="progress-bar">
+                <div class="progress css">70%</div>
+            </div>
+            <div class="skill-name">JAVASCRIPT</div>
+            <div class="progress-bar">
+                <div class="progress javascript">50%</div>
+            </div>
+        <div class="skill-name">ADOBE ILLUSTRATOR</div>
+            <div class="progress-bar">
+                <div class="progress adobeillustrator">70%</div>
+            </div>
+                <div class="skill-name">PHOTOSHOP</div>
+            <div class="progress-bar">
+                <div class="progress photoshop">70%</div>
+            </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

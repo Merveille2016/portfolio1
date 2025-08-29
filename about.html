@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>About Me</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+     <nav class="navbar">
+    <div class="logo">My Portfolio</div>
+        <button class="menu-btn"onclick="toggleMenu()">≡</button>
+        <!-- hidden menu -->
+         <div class="nav-links"id="navlinks">
+        <a href="index.html">Home</a> 
+        <a href="about.html">About</a> 
+        <a href="skills.html">skills/Technologies</a> 
+        <a href="project.html">Project</a> 
+        <a href="contact.html">Contact</a>
+        <!-- search inside menu -->
+         <form class="search-box"onsubmit="return performSearch(event)">
+        <input type="text"id="searchInput"placeholder="search.......">
+        <button onclick="searchSection()">Go</button>
+         </div>
+          </div>
+   </nav> 
+        <h2>About Me</h2>
+        <div class="owner">
+        <img src="images/img.jpg" alt="my picture">
+        </div>
+        <label for="name">Name:<strong>NJOUNKUEP MERVEILLE</strong></label><br><br>
+        <label for="profile">Profile:<strong>Junior Developer</strong></label><br><br>
+        <label for="email">Email:<strong>mnjounkuep@gmail.com</strong></label><br><br>
+        <label for="phone">Phone:<strong>+237672464364</strong></label><br><br>
+        <p>I am a passionate Software Engineer and a developer based in Yaounde, Cameroon. I am deeply commited to continous growth in knowledge,wisdom,and vocabulary. i enjoy simplifying complex topics and using practical examples to make things easy when developing. Alongside coding ,i love reading watching series and listening to musics.My goal is to keep improving in every area of my life and to used my skills to make a positive difference.</p>
+        <script src="script.js"></script>
+    </body>
+</html> 
